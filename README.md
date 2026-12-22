@@ -6,7 +6,9 @@
 
 I build software across web, AI, and blockchain — from backend systems to user-facing products.
 
-<a href="https://github.com/farhanalam100">GitHub</a> · <a href="https://www.linkedin.com/in/farhan-alam-73a3733a/">LinkedIn</a> · <a href="https://github.com/farhanalam100?tab=repositories">Repositories</a>
+<a href="https://github.com/farhanalam100"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/farhan-alam-73a3733a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://discord.com/users/910430998251049022"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 
 </div>
 
